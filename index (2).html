@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shravani Wagh | Information Technology Portfolio</title>
+  <meta name="description" content="Portfolio of Shravani Wagh, Third Year B.Sc. Information Technology student.">
+  <meta name="theme-color" content="#f5f5f0">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='50' fill='%23173a2b'/><text x='50' y='64' font-size='40' text-anchor='middle' fill='white' font-family='Georgia,serif'>SW</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <!-- NAVIGATION: floating pill with sliding highlight; full-screen menu on mobile -->
+  <header class="nav-wrap">
+    <div class="nav">
+      <a href="#home" class="brand" aria-label="Back to top">SW</a>
+      <nav class="links" id="links" aria-label="Main">
+        <span class="pill" id="pill"></span>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#strengths">Strengths</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button>
+    </div>
+  </header>
+  <div class="sheet" id="sheet" aria-hidden="true">
+    <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
+    <a href="#projects">Projects</a><a href="#strengths">Strengths</a><a href="#contact">Contact</a>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="wrap">
+        <p class="intro" data-reveal>Third Year B.Sc. Information Technology student</p>
+        <h1 class="display">
+          <span class="line"><span>Shravani</span></span>
+          <span class="line"><span>Wagh</span></span>
+        </h1>
+
+        <div class="hero-row">
+          <div class="hero-copy" data-reveal style="--d:.5s">
+            <p>I solve problems step by step, learn fast and stay calm when it counts. I'm looking for opportunities to grow in tech.</p>
+            <div class="actions">
+              <a href="#projects" class="btn solid" data-magnet>View my project</a>
+              <a href="#contact" class="btn line" data-magnet>Get in touch</a>
+            </div>
+          </div>
+
+          <!-- Initials monogram with rotating text ring (no photo) -->
+          <div class="monogram" id="monogram" aria-hidden="true">
+            <svg class="ring" viewBox="0 0 200 200">
+              <defs><path id="circ" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs>
+              <text><textPath href="#circ" textLength="505">Information Technology   Python   Basic Java   Problem Solving   </textPath></text>
+            </svg>
+            <div class="disc"><span>SW</span></div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <h2 class="h2" data-reveal>About me</h2>
+        <p class="statement" id="statement">I'm a third-year IT student who learns quickly, manages time well and keeps calm under pressure. I write Python, I'm growing in Java, and I'm curious about keeping people safe online.</p>
+        <div class="two" data-reveal>
+          <p>My college project on phishing and fraud awareness showed me how much a little knowledge can protect people from digital threats. It's the kind of practical, useful technology I want to keep working on.</p>
+          <p>I'm now looking for internships and entry-level roles where I can apply what I've learned and keep building my skills.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="wrap">
+        <h2 class="h2" data-reveal>Education</h2>
+        <article class="edu" data-reveal>
+          <p class="edu-status">Currently pursuing</p>
+          <h3>B.Sc. Information Technology</h3>
+          <p class="edu-sub">Third Year (TY)</p>
+          <p class="edu-college">Pune Vidyarthi Griha's College of Science and Technology<br>Ghatkopar, Mumbai</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS (edit freely) -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <h2 class="h2" data-reveal>Technical skills</h2>
+        <ul class="skill-list">
+          <li data-reveal><span class="name">Python</span><span class="note">Main programming language</span></li>
+          <li data-reveal><span class="name">Java</span><span class="note">Basic level</span></li>
+          <li data-reveal><span class="name">Problem solving</span><span class="note">Breaking problems into clear steps</span></li>
+          <li data-reveal><span class="name">Cybersecurity awareness</span><span class="note">Through my college project</span></li>
+          <li data-reveal><span class="name">Web development basics</span><span class="note">Currently learning</span></li>
+          <li data-reveal><span class="name">Git &amp; GitHub</span><span class="note">Currently learning</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2 class="h2" data-reveal>Projects</h2>
+        <article class="project" id="project" data-reveal>
+          <div class="project-text">
+            <p class="tag">College project</p>
+            <h3>Phishing Scam and Fraud Detection Awareness Program</h3>
+            <p>An awareness-focused project that helps people recognise phishing scams and online fraud, and understand how to protect themselves from common digital threats.</p>
+            <ul class="chips"><li>Cybersecurity awareness</li><li>Phishing</li><li>Fraud detection</li></ul>
+            <!-- Add your repo or report link, then remove the comment markers:
+            <a class="btn light" href="https://github.com/your-username/your-repo" target="_blank" rel="noopener">View on GitHub</a> -->
+          </div>
+          <!-- Illustration only: common phishing warning signs -->
+          <div class="mock" aria-hidden="true">
+            <div class="mail">
+              <div class="mail-top"><i></i><i></i><i></i></div>
+              <p class="subj">Urgent: verify your account now</p>
+              <span class="bar w90"></span><span class="bar w70"></span>
+              <span class="fake-btn">Verify now</span>
+              <span class="flag f1">Urgent tone</span>
+              <span class="flag f2">Suspicious link</span>
+            </div>
+            <p class="cap">Illustration of common phishing warning signs</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STRENGTHS -->
+    <section class="section" id="strengths">
+      <div class="wrap">
+        <h2 class="h2" data-reveal>Strengths</h2>
+        <div class="grid">
+          <article data-reveal><h3>Quick learner</h3><p>I pick up new tools and concepts fast and put them to use right away.</p></article>
+          <article data-reveal><h3>Time management</h3><p>I plan my work, set priorities and meet deadlines.</p></article>
+          <article data-reveal><h3>Problem solving</h3><p>I break problems into small steps and work through them logically.</p></article>
+          <article data-reveal><h3>Calm under pressure</h3><p>I stay focused and think clearly when things get busy.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <h2 class="h2 big" data-reveal>Let's talk.</h2>
+        <p class="lead" data-reveal>I'd be glad to hear about internships, entry-level roles or learning opportunities.</p>
+        <a class="mail-link" id="mailLink" href="mailto:wshravani720@gmail.com" data-reveal>wshravani720@gmail.com</a>
+        <div class="actions" data-reveal>
+          <button class="btn light" id="copyBtn" type="button">Copy email</button>
+          <!-- Replace these with your own profile URLs -->
+          <a class="btn outline" href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn outline" href="https://www.linkedin.com/in/shravani-wagh-b880a2398" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap"><p>&copy; <span id="year">2026</span> Shravani Wagh</p><a href="#home">Back to top</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
